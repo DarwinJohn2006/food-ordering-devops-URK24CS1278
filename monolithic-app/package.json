@@ -1,0 +1,16 @@
+{
+  "name": "food-ordering-monolith",
+  "version": "1.0.0",
+  "description": "Food order and delivery app built as a monolith: frontend, backend and database in one project.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test"
+  },
+  "engines": { "node": ">=18" },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "better-sqlite3": "^12.2.0",
+    "express": "^4.19.2"
+  }
+}
