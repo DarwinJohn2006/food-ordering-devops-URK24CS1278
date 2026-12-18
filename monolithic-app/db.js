@@ -84,7 +84,7 @@ function seed() {
     ['Sweet Tooth', 'Desserts, Bakery', '🍰', 4.3, 300, 25, '+91 90000 44444', [
       ['Chocolate Brownie', 'Desserts', 119, 1], ['Red Velvet Slice', 'Desserts', 149, 1],
       ['Vanilla Ice Cream', 'Desserts', 89, 1], ['Filter Coffee', 'Drinks', 59, 1]]],
-    ['Dosa Corner', 'South Indian', '🥞', 3.9, 250, 18, '+91 90000 55555', [
+    ['Karunya Foodcourt', 'South Indian', '🥞', 3.9, 250, 18, '+91 90000 55555', [
       ['Masala Dosa', 'South Indian', 99, 1], ['Idli Sambar', 'South Indian', 69, 1],
       ['Medu Vada', 'Snacks', 59, 1], ['Filter Coffee', 'Drinks', 40, 1]]],
     ['Wok Express', 'Chinese, Asian', '🍜', 4.2, 450, 35, '+91 90000 66666', [
